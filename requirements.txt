@@ -8,6 +8,7 @@ feedparser>=6.0.0
 Flask>=3.0.0
 python-telegram-bot[job-queue]>=20.0
 gunicorn>=21.2.0
-sqlite3  # Usually built-in
+
+
 
 
